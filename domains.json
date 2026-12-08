@@ -1,7 +1,8 @@
 {
   "coolgames.com": {
     "url": "https://raw.githubusercontent.com/Minecraft-Schools/coolgames/main",
-    "social": true
+    "social": true,
+    "verified": true
   },
   "clicker-game.com": "https://raw.githubusercontent.com/Minecraft-Schools/clicker/main",
   "mygames.com": {
